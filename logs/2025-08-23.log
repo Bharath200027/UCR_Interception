@@ -1,0 +1,4 @@
+2025-08-23 10:57:07.9025 INFO Launching UCR 
+2025-08-23 10:57:12.4409 ERROR Failed to load context.xml 
+2025-08-23 10:57:13.5907 INFO UCR is already running, sending args: {} 
+2025-08-23 10:57:14.4547 DEBUG Start bind mode 
